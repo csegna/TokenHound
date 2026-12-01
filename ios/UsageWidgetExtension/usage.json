@@ -1,0 +1,283 @@
+{
+  "updatedAt": "2026-12-01T07:33:43.704664+00:00",
+  "provider": "OpenAI",
+  "plan": "Demo",
+  "lifetimeTokens": 1250000000,
+  "peakDailyTokens": 125000000,
+  "currentStreakDays": 5,
+  "longestStreakDays": 18,
+  "longestRunningTurnSec": 420,
+  "primaryLimit": {
+    "usedPercent": 24,
+    "windowDurationMins": 300,
+    "resetsAt": 1796121223
+  },
+  "secondaryLimit": {
+    "usedPercent": 76,
+    "windowDurationMins": 10080,
+    "resetsAt": 1796344423
+  },
+  "availableResets": 3,
+  "dailyUsage": [
+    {
+      "startDate": "2026-11-02",
+      "tokens": 15942603
+    },
+    {
+      "startDate": "2026-11-03",
+      "tokens": 4356886
+    },
+    {
+      "startDate": "2026-11-04",
+      "tokens": 37913810
+    },
+    {
+      "startDate": "2026-11-05",
+      "tokens": 33868828
+    },
+    {
+      "startDate": "2026-11-06",
+      "tokens": 30958838
+    },
+    {
+      "startDate": "2026-11-07",
+      "tokens": 19728463
+    },
+    {
+      "startDate": "2026-11-08",
+      "tokens": 14756669
+    },
+    {
+      "startDate": "2026-11-09",
+      "tokens": 74197857
+    },
+    {
+      "startDate": "2026-11-10",
+      "tokens": 12668732
+    },
+    {
+      "startDate": "2026-11-11",
+      "tokens": 80254563
+    },
+    {
+      "startDate": "2026-11-12",
+      "tokens": 57629388
+    },
+    {
+      "startDate": "2026-11-13",
+      "tokens": 5265799
+    },
+    {
+      "startDate": "2026-11-14",
+      "tokens": 4999315
+    },
+    {
+      "startDate": "2026-11-15",
+      "tokens": 13575562
+    },
+    {
+      "startDate": "2026-11-16",
+      "tokens": 30345092
+    },
+    {
+      "startDate": "2026-11-17",
+      "tokens": 32227216
+    },
+    {
+      "startDate": "2026-11-18",
+      "tokens": 68827638
+    },
+    {
+      "startDate": "2026-11-19",
+      "tokens": 81801586
+    },
+    {
+      "startDate": "2026-11-20",
+      "tokens": 4561597
+    },
+    {
+      "startDate": "2026-11-21",
+      "tokens": 76329037
+    },
+    {
+      "startDate": "2026-11-22",
+      "tokens": 27687537
+    },
+    {
+      "startDate": "2026-11-23",
+      "tokens": 74140807
+    },
+    {
+      "startDate": "2026-11-24",
+      "tokens": 57306997
+    },
+    {
+      "startDate": "2026-11-25",
+      "tokens": 30587039
+    },
+    {
+      "startDate": "2026-11-26",
+      "tokens": 61291817
+    },
+    {
+      "startDate": "2026-11-27",
+      "tokens": 80089901
+    },
+    {
+      "startDate": "2026-11-28",
+      "tokens": 38338124
+    },
+    {
+      "startDate": "2026-11-29",
+      "tokens": 1872248
+    },
+    {
+      "startDate": "2026-11-30",
+      "tokens": 22429110
+    },
+    {
+      "startDate": "2026-12-01",
+      "tokens": 57722344
+    }
+  ],
+  "claude": {
+    "provider": "Claude Code",
+    "lifetimeTokens": 940000000,
+    "peakDailyTokens": 98000000,
+    "currentStreakDays": 4,
+    "longestStreakDays": 12,
+    "dailyUsage": [
+      {
+        "startDate": "2026-11-02",
+        "tokens": 23833825
+      },
+      {
+        "startDate": "2026-11-03",
+        "tokens": 19647630
+      },
+      {
+        "startDate": "2026-11-04",
+        "tokens": 11434052
+      },
+      {
+        "startDate": "2026-11-05",
+        "tokens": 15449461
+      },
+      {
+        "startDate": "2026-11-06",
+        "tokens": 52237223
+      },
+      {
+        "startDate": "2026-11-07",
+        "tokens": 23588477
+      },
+      {
+        "startDate": "2026-11-08",
+        "tokens": 7859215
+      },
+      {
+        "startDate": "2026-11-09",
+        "tokens": 7224068
+      },
+      {
+        "startDate": "2026-11-10",
+        "tokens": 26496489
+      },
+      {
+        "startDate": "2026-11-11",
+        "tokens": 7490526
+      },
+      {
+        "startDate": "2026-11-12",
+        "tokens": 25090698
+      },
+      {
+        "startDate": "2026-11-13",
+        "tokens": 57874384
+      },
+      {
+        "startDate": "2026-11-14",
+        "tokens": 24082477
+      },
+      {
+        "startDate": "2026-11-15",
+        "tokens": 41515368
+      },
+      {
+        "startDate": "2026-11-16",
+        "tokens": 18751694
+      },
+      {
+        "startDate": "2026-11-17",
+        "tokens": 55165461
+      },
+      {
+        "startDate": "2026-11-18",
+        "tokens": 3915909
+      },
+      {
+        "startDate": "2026-11-19",
+        "tokens": 49971471
+      },
+      {
+        "startDate": "2026-11-20",
+        "tokens": 31831481
+      },
+      {
+        "startDate": "2026-11-21",
+        "tokens": 36985658
+      },
+      {
+        "startDate": "2026-11-22",
+        "tokens": 9376941
+      },
+      {
+        "startDate": "2026-11-23",
+        "tokens": 62894194
+      },
+      {
+        "startDate": "2026-11-24",
+        "tokens": 26403012
+      },
+      {
+        "startDate": "2026-11-25",
+        "tokens": 6288191
+      },
+      {
+        "startDate": "2026-11-26",
+        "tokens": 38046819
+      },
+      {
+        "startDate": "2026-11-27",
+        "tokens": 20674861
+      },
+      {
+        "startDate": "2026-11-28",
+        "tokens": 56660404
+      },
+      {
+        "startDate": "2026-11-29",
+        "tokens": 43187302
+      },
+      {
+        "startDate": "2026-11-30",
+        "tokens": 42508157
+      },
+      {
+        "startDate": "2026-12-01",
+        "tokens": 60421660
+      }
+    ],
+    "limitsUpdatedAt": "2026-12-01T07:33:43.704664+00:00",
+    "primaryLimit": {
+      "usedPercent": 18,
+      "windowDurationMins": 300,
+      "resetsAt": 1796124823
+    },
+    "secondaryLimit": {
+      "usedPercent": 42,
+      "windowDurationMins": 10080,
+      "resetsAt": 1796456023
+    }
+  }
+}

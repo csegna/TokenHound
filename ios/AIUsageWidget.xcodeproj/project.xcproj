@@ -1,0 +1,271 @@
+{
+  "files": [
+    {
+      "path": "UsageWidgetExtensionExtension.entitlements"
+    },
+    {
+      "path": "AIUsageWidget",
+      "kind": "folder",
+      "membership-exceptions": [
+        {
+          "target": "AIUsageWidget",
+          "exclusions": [
+            "Info.plist"
+          ]
+        },
+        {
+          "target": "UsageWidgetExtensionExtension",
+          "inclusions": [
+            "AnalyticsView.swift",
+            "ClaudeDashboard.swift",
+            "LimitsView.swift",
+            "NotificationLedger.swift",
+            "NotificationSettingsView.swift",
+            "OverviewView.swift",
+            "RefreshUsageIntent.swift",
+            "SecureStorage.swift",
+            "TokenHoundTheme.swift",
+            "UsageClient.swift",
+            "UsageData.swift",
+            "UsageNotifications.swift",
+            "server-cert.cer"
+          ]
+        }
+      ],
+      "target-membership": [
+        "AIUsageWidget"
+      ]
+    },
+    {
+      "path": "UsageWidgetExtension",
+      "kind": "folder",
+      "membership-exceptions": [
+        {
+          "target": "AIUsageWidget",
+          "inclusions": [
+            "usage.json"
+          ]
+        },
+        {
+          "target": "UsageWidgetExtensionExtension",
+          "exclusions": [
+            "Info.plist"
+          ]
+        }
+      ],
+      "target-membership": [
+        "UsageWidgetExtensionExtension"
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "Frameworks",
+      "children": [
+        {
+          "path": "<SDK>/System/Library/Frameworks/WidgetKit.framework",
+          "target-membership": [
+            "UsageWidgetExtensionExtension/frameworks"
+          ]
+        },
+        {
+          "path": "<SDK>/System/Library/Frameworks/SwiftUI.framework",
+          "target-membership": [
+            "UsageWidgetExtensionExtension/frameworks"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        {
+          "path": "<PRODUCTS>/AIUsageWidget.app",
+          "id": "9E31181A30BCF86100691FF8",
+          "type": "wrapper.application",
+          "index": false
+        },
+        {
+          "path": "<PRODUCTS>/UsageWidgetExtensionExtension.appex",
+          "id": "9E31182B30BCF8D300691FF8",
+          "type": "wrapper.app-extension",
+          "target-membership": [
+            {
+              "build-phase": "AIUsageWidget/copy/Embed Foundation Extensions",
+              "header-preservation": "remove-on-copy"
+            }
+          ],
+          "index": false
+        }
+      ]
+    }
+  ],
+  "last-swift-update": "27.2",
+  "build-settings": {
+    "CLANG_WARN_RANGE_LOOP_ANALYSIS": "YES",
+    "ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS": "YES",
+    "CLANG_WARN_INFINITE_RECURSION": "YES",
+    "GCC_OPTIMIZATION_LEVEL[config=Debug]": "0",
+    "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
+    "MTL_ENABLE_DEBUG_INFO[config=Debug]": "INCLUDE_SOURCE",
+    "GCC_WARN_UNUSED_VARIABLE": "YES",
+    "CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING": "YES",
+    "CLANG_WARN_UNGUARDED_AVAILABILITY": "YES_AGGRESSIVE",
+    "COPY_PHASE_STRIP": "NO",
+    "CLANG_WARN_BOOL_CONVERSION": "YES",
+    "CLANG_WARN_ENUM_CONVERSION": "YES",
+    "CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS": "YES",
+    "CLANG_WARN_COMMA": "YES",
+    "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG $(inherited)",
+    "CLANG_WARN_INT_CONVERSION": "YES",
+    "ENABLE_STRICT_OBJC_MSGSEND": "YES",
+    "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
+    "CLANG_WARN_EMPTY_BODY": "YES",
+    "CLANG_WARN_SUSPICIOUS_MOVE": "YES",
+    "SDKROOT": "iphoneos",
+    "MTL_FAST_MATH": "YES",
+    "IPHONEOS_DEPLOYMENT_TARGET": "27.2",
+    "CLANG_ENABLE_OBJC_ARC": "YES",
+    "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
+    "GCC_C_LANGUAGE_STANDARD": "gnu17",
+    "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
+    "CLANG_ENABLE_MODULES": "YES",
+    "ALWAYS_SEARCH_USER_PATHS": "NO",
+    "CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF": "YES",
+    "CLANG_WARN_DIRECT_OBJC_ISA_USAGE": "YES_ERROR",
+    "CLANG_WARN_CONSTANT_CONVERSION": "YES",
+    "GCC_NO_COMMON_BLOCKS": "YES",
+    "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",
+    "GCC_PREPROCESSOR_DEFINITIONS[config=Debug]": [
+      "DEBUG=1",
+      "$(inherited)"
+    ],
+    "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
+    "VALIDATE_PRODUCT[config=Release]": "YES",
+    "CLANG_WARN_OBJC_ROOT_CLASS": "YES_ERROR",
+    "ENABLE_TESTABILITY[config=Debug]": "YES",
+    "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
+    "CLANG_CXX_LANGUAGE_STANDARD": "gnu++20",
+    "LOCALIZATION_PREFERS_STRING_CATALOGS": "YES",
+    "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
+    "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
+    "CLANG_ANALYZER_NONNULL": "YES",
+    "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
+    "GCC_WARN_UNDECLARED_SELECTOR": "YES",
+    "CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION": "YES_AGGRESSIVE",
+    "CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER": "YES",
+    "CLANG_ENABLE_OBJC_WEAK": "YES",
+    "CLANG_WARN_STRICT_PROTOTYPES": "YES",
+    "ENABLE_USER_SCRIPT_SANDBOXING": "YES",
+    "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
+    "GCC_WARN_UNUSED_FUNCTION": "YES",
+    "CLANG_WARN_UNREACHABLE_CODE": "YES",
+    "CLANG_WARN_NON_LITERAL_NULL_CONVERSION": "YES",
+    "CLANG_WARN_OBJC_LITERAL_CONVERSION": "YES",
+    "GCC_DYNAMIC_NO_PIC[config=Debug]": "NO",
+    "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone"
+  },
+  "last-upgrade": "27.2",
+  "targets": [
+    {
+      "product-type": "application",
+      "product": "Products/AIUsageWidget.app",
+      "build-settings": {
+        "CODE_SIGN_ENTITLEMENTS": "AIUsageWidget/AIUsageWidget.entitlements",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "MARKETING_VERSION": "1.0",
+        "CURRENT_PROJECT_VERSION": "1",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.personal.AIUsageWidget",
+        "SWIFT_DEFAULT_ACTOR_ISOLATION": "MainActor",
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
+        "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
+        "INFOPLIST_KEY_CFBundleDisplayName": "TokenHound",
+        "INFOPLIST_KEY_UILaunchScreen_Generation": "YES",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+        "CODE_SIGN_STYLE": "Automatic",
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "INFOPLIST_KEY_NSLocalNetworkUsageDescription": "Connect to my Mac to retrieve my private AI usage statistics.",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks"
+        ],
+        "SWIFT_VERSION": "5.0",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "IPHONEOS_DEPLOYMENT_TARGET": "26.6",
+        "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
+        "ENABLE_PREVIEWS": "YES",
+        "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_EMIT_LOC_STRINGS": "YES",
+        "INFOPLIST_FILE": "AIUsageWidget/Info.plist",
+        "GENERATE_INFOPLIST_FILE": "YES"
+      },
+      "id": "9E31181930BCF86100691FF8",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources",
+        {
+          "kind": "copy",
+          "name": "Embed Foundation Extensions",
+          "bundle-base-path": "plugins-directory"
+        }
+      ],
+      "dependencies": [
+        "UsageWidgetExtensionExtension"
+      ],
+      "name": "AIUsageWidget"
+    },
+    {
+      "id": "9E31182A30BCF8D300691FF8",
+      "product": "Products/UsageWidgetExtensionExtension.appex",
+      "product-type": "app-extension",
+      "name": "UsageWidgetExtensionExtension",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources"
+      ],
+      "build-settings": {
+        "CODE_SIGN_ENTITLEMENTS": "UsageWidgetExtensionExtension.entitlements",
+        "MARKETING_VERSION": "1.0",
+        "CURRENT_PROJECT_VERSION": "1",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.personal.AIUsageWidget.UsageWidgetExtension",
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
+        "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
+        "ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME": "WidgetBackground",
+        "INFOPLIST_KEY_CFBundleDisplayName": "UsageWidgetExtension",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+        "CODE_SIGN_STYLE": "Automatic",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@executable_path/../../Frameworks"
+        ],
+        "SWIFT_VERSION": "5.0",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "IPHONEOS_DEPLOYMENT_TARGET": "26",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "INFOPLIST_KEY_NSHumanReadableCopyright": "",
+        "SKIP_INSTALL": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_EMIT_LOC_STRINGS": "YES",
+        "INFOPLIST_FILE": "UsageWidgetExtension/Info.plist",
+        "GENERATE_INFOPLIST_FILE": "YES"
+      }
+    }
+  ],
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release"
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base"
+    ]
+  }
+}

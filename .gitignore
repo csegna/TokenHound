@@ -1,0 +1,53 @@
+# Credentials and private certificates
+access_key.txt
+*.pem
+*.key
+*.cer
+*.p12
+*.mobileprovision
+.env
+.env.*
+auth.json
+credentials.json
+
+# Private usage data
+usage.json
+claude_limits.json
+cached-usage.json
+tokenhound-offline.json
+*.jsonl
+*.sqlite
+*.sqlite3
+
+# Local configuration
+.claude/
+.codex/
+*.plist.local
+*.xcconfig.local
+
+# Logs and backups
+*.log
+*.tmp
+*.bak
+*.backup*
+*.pre-*
+*.lock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Public portfolio demo resources only
+!/ios/UsageWidgetExtension/usage.json
+!/ios/AIUsageWidget/server-cert.cer
